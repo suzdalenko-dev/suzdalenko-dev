@@ -50,3 +50,6 @@
 
 
 Building real-time industrial dashboards, production monitoring systems, Power BI analytics, and backend automations for manufacturing companies.
+
+### VS CODE EXTENSIONS
+(vs code extensions)[https://marketplace.visualstudio.com/publishers/suzdalenko-dev]
