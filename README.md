@@ -3,6 +3,10 @@
 <img src="g1.jpg" alt="Cuadro de mando financiero Suzdalenko Alexey"  width="900" />
 <img src="g2.jpg" alt="Cuadro de mando financiero Suzdalenko Alexey"  width="900" />
 
+### Power Bi Tabla Dinámica - Cálculo de Venta/Coste/Margen/Beneficio
+<img src="tabla-dinamica-power-bi.png" alt="Power Bi Tabla Dinámica - Cálculo de Venta/Coste/Margen/Beneficio Suzdalenko Alexey" width="900"/>
+
+
 ### Demo desglose de tiempos y ritmos de producción en vivo
 <img src="https://suzdalenko-dev.github.io/suzdalenko-dev/prod.png" alt="Desglose de tiempos y ritmos de producción" width="900">
 
